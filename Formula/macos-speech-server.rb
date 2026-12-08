@@ -7,8 +7,8 @@ class MacosSpeechServer < Formula
   head "https://github.com/dokterbob/macos-speech-server.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/dokterbob/homebrew-macos-speech-server/releases/download/macos-speech-server-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f397011394a22ed6c91b4e5cffd0f0b24c9de7e363df839ab07aa516a5025181"
+    root_url "https://github.com/dokterbob/homebrew-macos-speech-server/releases/download/macos-speech-server-0.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d9d6bc94c49b6bba7b162318217a4cf235362e10d96f21cbd3e3937cd3ea3f9f"
   end
 
   # The binary runs on macOS 14+, but building needs a Swift 6.2 toolchain (Xcode 26 or the
